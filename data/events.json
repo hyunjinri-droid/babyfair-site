@@ -824,9 +824,9 @@
     },
     {
       "id": "cobe-daejeon-2026-12",
-      "name": "2026 코베 베이비페어 대전",
-      "organizer": "코베",
-      "organizerUrl": "https://www.cobe.co.kr",
+      "name": "대전맘아랑베이비페어",
+      "organizer": "맘아랑",
+      "organizerUrl": "",
       "type": "babyfair",
       "venue": "대전컨벤션센터 제2전시장(DCC)",
       "city": "대전",
@@ -835,17 +835,18 @@
       "endDate": "2026-12-13",
       "openTime": "10:00",
       "closeTime": "18:00",
-      "officialUrl": "https://www.cobe.co.kr",
+      "officialUrl": "",
       "preRegUrl": "",
       "preRegFree": true,
       "confirmed": true,
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-13",
+      "notes": "주최: (주)이앤애드. 사전등록 무료, 현장등록 5,000원."
     },
     {
       "id": "cobe-gwangju-2026-12",
-      "name": "2026 코베 베이비페어 광주",
-      "organizer": "코베",
-      "organizerUrl": "https://www.cobe.co.kr",
+      "name": "광주베이비&키즈페어",
+      "organizer": "IOK",
+      "organizerUrl": "https://www.iokbaby.co.kr",
       "type": "babyfair",
       "venue": "김대중컨벤션센터(KDJ Center)",
       "city": "광주",
@@ -854,11 +855,12 @@
       "endDate": "2026-12-13",
       "openTime": "10:00",
       "closeTime": "18:00",
-      "officialUrl": "https://www.cobe.co.kr",
-      "preRegUrl": "",
+      "officialUrl": "https://iokbaby.co.kr/fair1/",
+      "preRegUrl": "https://iokbaby.co.kr/fair1/",
       "preRegFree": true,
       "confirmed": true,
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-13",
+      "notes": "주최: 아이오케이 에이전시. IOK 홈페이지에서 사전등록 시 무료입장."
     },
     {
       "id": "befe-coex-2027-04",
