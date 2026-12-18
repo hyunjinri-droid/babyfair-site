@@ -906,7 +906,7 @@
     },
     {
       "id": "dream-busan-2027-01",
-      "name": "부산 드림 베이비페어",
+      "name": "제42회 부산 드림 베이비페어&유아교육전",
       "organizer": "드림베이비페어",
       "organizerUrl": "https://dreambabyfair.co.kr",
       "type": "babyfair",
@@ -923,7 +923,28 @@
       "preRegFree": true,
       "confirmed": true,
       "verifiedAt": "2026-12-13",
-      "notes": "드림 베이비페어 공식 홈페이지에 상반기 벡스코 일정으로 게시. 사전등록 페이지 오픈 시 반영."
+      "notes": "주최 ㈜앤유. 벡스코 제2전시장 4홀, 약 130개사 390부스 규모 예정. 사전등록 페이지 오픈 시 반영."
+    },
+    {
+      "id": "edu-coex-2027-01",
+      "name": "2027 대한민국 교육박람회",
+      "organizer": "대한민국 교육박람회",
+      "organizerUrl": "",
+      "type": "edufair",
+      "venue": "코엑스(COEX) Hall A·B",
+      "city": "서울",
+      "region": "서울",
+      "address": "서울특별시 강남구 영동대로 513 코엑스",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-29",
+      "openTime": "10:00",
+      "closeTime": "17:00",
+      "officialUrl": "https://www.coex.co.kr/exhibitions/2027-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EA%B5%90%EC%9C%A1%EB%B0%95%EB%9E%8C%ED%9A%8C/",
+      "preRegUrl": "",
+      "preRegFree": null,
+      "confirmed": true,
+      "verifiedAt": "2026-12-18",
+      "notes": "코엑스 공식 전시 일정 기준. 유아·초등 교육 존이 있는 일반 교육박람회(유아교육전 아님). 입장 마감 16:30."
     }
   ]
 }
