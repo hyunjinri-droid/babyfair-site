@@ -49,7 +49,7 @@ const fmtRange = (s, e) => {
   const [, sm, sd] = s.split("-");
   const [, em, ed] = e.split("-");
   const dow = ["일", "월", "화", "수", "목", "금", "토"];
-  const w = (x) => dow[new Date(x + "T00:00:00+09:00").getDay()];
+  const w = (x) => dow[new Date(x + "T00:00:00Z").getUTCDay()];
   return sm === em
     ? `${+sm}월 ${+sd}일(${w(s)}) ~ ${+ed}일(${w(e)})`
     : `${+sm}월 ${+sd}일(${w(s)}) ~ ${+em}월 ${+ed}일(${w(e)})`;
@@ -138,11 +138,11 @@ const jsonldBlock =
 // 기존 index.html의 FAIRS 배열을 덮어씁니다 (JS 렌더링 방식 유지).
 const DOW = ["일", "월", "화", "수", "목", "금", "토"];
 const fairsArray = events.map((ev) => {
-  const sd = new Date(ev.startDate + "T00:00:00+09:00");
+  const [, month, day] = ev.startDate.split("-").map(Number);
   return {
     id: ev.id,
-    month: sd.getMonth() + 1,
-    day: sd.getDate(),
+    month,
+    day,
     name: ev.name,
     brand: ev.organizer,
     type: ev.type || "베이비페어",
