@@ -945,6 +945,48 @@
       "confirmed": true,
       "verifiedAt": "2026-12-18",
       "notes": "코엑스 공식 전시 일정 기준. 유아·초등 교육 존이 있는 일반 교육박람회(유아교육전 아님). 입장 마감 16:30."
+    },
+    {
+      "id": "messe-cheongju-2027-01",
+      "name": "2027 충북청주베이비페어",
+      "organizer": "메세코리아",
+      "organizerUrl": "https://cjbaby.kr",
+      "type": "babyfair",
+      "venue": "청주 오스코(OSCO)",
+      "city": "청주",
+      "region": "기타 지방",
+      "address": "",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-24",
+      "openTime": "10:00",
+      "closeTime": "18:00",
+      "officialUrl": "https://cjbaby.kr",
+      "preRegUrl": "",
+      "preRegFree": true,
+      "confirmed": true,
+      "verifiedAt": "2027-01-01",
+      "notes": "주최 (주)메세코리아. 평일 17:30, 주말 18:00까지. 사전등록 시 무료, 현장 5,000원."
+    },
+    {
+      "id": "cobe-suwon-2027-01",
+      "name": "2027 코베 베이비페어 수원",
+      "organizer": "코베",
+      "organizerUrl": "https://www.cobe.co.kr",
+      "type": "babyfair",
+      "venue": "수원메쎄(수원역)",
+      "city": "수원",
+      "region": "경기·인천",
+      "address": "",
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-31",
+      "openTime": "10:00",
+      "closeTime": "18:00",
+      "officialUrl": "https://www.cobe.co.kr",
+      "preRegUrl": "",
+      "preRegFree": true,
+      "confirmed": true,
+      "verifiedAt": "2027-01-01",
+      "notes": "사전등록 2026-10-22 ~ 2027-01-20. 사전·현장등록 시 4일간 무료입장(1인 1매)."
     }
   ]
 }
