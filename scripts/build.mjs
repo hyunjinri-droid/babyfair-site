@@ -250,6 +250,7 @@ const staticPages = [
   "/momsholic-babyfair.html", "/kintex-babyfair.html", "/coex-babyfair.html",
   "/kintex-prereg.html", "/coex-free.html", "/blog-babyfair-supplies.html",
   "/blog-checklist.html", "/about.html",
+  "/blog-2027-birth-support-changes.html", "/blog-2027-auto-payment.html",
 ];
 
 const urls = [
